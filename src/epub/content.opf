@@ -31,12 +31,12 @@
 		<dc:title id="title">June Moon</dc:title>
 		<meta property="file-as" refines="#title">June Moon</meta>
 		<dc:subject id="subject-1">Drama</dc:subject>
-		<dc:subject id="subject-2">Lyricists</dc:subject>
-		<dc:subject id="subject-3">Composers</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85039316</meta>
+		<dc:subject id="subject-2">Lyricists</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85079181</meta>
+		<dc:subject id="subject-3">Composers</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85029386</meta>
 		<meta property="schema:genre">Comedy</meta>
